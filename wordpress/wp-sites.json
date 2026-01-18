@@ -1,0 +1,102 @@
+{
+  "sites": [
+    {
+      "id": "main-site",
+      "name": "BilledHer Main Portal",
+      "url": "https://billedher.com",
+      "admin_url": "https://billedher.com/wp-admin",
+      "api_url": "https://billedher.com/wp-json",
+      "credentials": {
+        "consumer_key": "",
+        "consumer_secret": "",
+        "username": "",
+        "password": ""
+      },
+      "role": "primary",
+      "business_entity": {
+        "name": "BilledHer Corporation",
+        "type": "corporation",
+        "tax_numbers": {
+          "gst_hst": "123456789RT0001"
+        }
+      },
+      "theme": {
+        "id": "billedher-main",
+        "primary_color": "#1A5F7A",
+        "secondary_color": "#086E7D",
+        "accent_color": "#FFC107"
+      },
+      "plugins": [
+        "woocommerce",
+        "billedher-connector",
+        "tax-manager"
+      ]
+    },
+    {
+      "id": "us-site",
+      "name": "BilledHer US Portal",
+      "url": "https://us.billedher.com",
+      "admin_url": "https://us.billedher.com/wp-admin",
+      "api_url": "https://us.billedher.com/wp-json",
+      "credentials": {
+        "consumer_key": "",
+        "consumer_secret": "",
+        "username": "",
+        "password": ""
+      },
+      "role": "secondary",
+      "business_entity": {
+        "name": "BilledHer LLC",
+        "type": "llc",
+        "tax_numbers": {
+          "ein": "12-3456789"
+        }
+      },
+      "theme": {
+        "id": "billedher-main",
+        "primary_color": "#1A5F7A",
+        "secondary_color": "#086E7D",
+        "accent_color": "#FFC107"
+      },
+      "plugins": [
+        "woocommerce",
+        "billedher-connector",
+        "tax-manager"
+      ]
+    }
+  ],
+  "brand_assets": {
+    "repository_url": "https://assets.billedher.com",
+    "logo": {
+      "primary": "logos/billedher-logo-primary.svg",
+      "secondary": "logos/billedher-logo-secondary.svg",
+      "favicon": "logos/billedher-favicon.ico"
+    },
+    "fonts": {
+      "heading": "Montserrat",
+      "body": "Open Sans",
+      "monospace": "Roboto Mono"
+    },
+    "colors": {
+      "primary": "#1A5F7A",
+      "secondary": "#086E7D",
+      "accent": "#FFC107",
+      "success": "#28A745",
+      "warning": "#FD7E14",
+      "danger": "#DC3545",
+      "neutral": {
+        "background": "#F8F9FA",
+        "border": "#E9ECEF",
+        "text_secondary": "#6C757D",
+        "text_primary": "#343A40"
+      }
+    }
+  },
+  "global_settings": {
+    "sync_frequency": "hourly",
+    "log_level": "info",
+    "webhook_secret": "",
+    "default_language": "en_US",
+    "alternative_languages": ["fr_CA", "es_US"]
+  }
+}
